@@ -1,166 +1,166 @@
 {
-  "updated_at": "2026-11-15T12:58:59.911392+01:00",
+  "updated_at": "2026-12-06T20:50:33.914409+01:00",
   "days": [
     {
-      "date": "2026-11-15",
+      "date": "2026-12-06",
       "workouts": [
         {
-          "title": "\"Level Set\"",
-          "description": "Every 1 min for 16 mins, alternating between:\n15/12 Bike Erg Calories\n4 Ring Push-ups"
+          "title": "\"Triple Time\"",
+          "description": "For time:\n30/24 Bike Erg Calories\n-- then --\n25 Hand Release Push-ups\n25 V-ups\n15 Hand Release Push-ups\n15 V-ups\n10 Hand Release Push-ups\n10 V-ups\n-- then --\n30/24 Bike Erg Calories"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "workouts": [
+        {
+          "title": "Strength cycle - Deadlift",
+          "description": "Deadlift 1x10 at 15% 1RM\nDeadlift 1x8 at 55% 1RM\nDeadlift 1x5 at 70% 1RM\nDeadlift 1x5 at 82% 1RM\nDeadlift 1x3 at 86% 1RM\nDeadlift 1x2+ at 92% 1RM\n\nRest as needed between sets."
+        },
+        {
+          "title": "\"Burn Down\"",
+          "description": "For time:\n50/40 Row Calories\n25 Hang Power Cleans, 45/32.5 kg\n40/32 Row Calories\n20 Hang Power Cleans, 45/32.5 kg\n30/24 Row Calories\n15 Hang Power Cleans, 45/32.5 kg\n20/16 Row Calories\n10 Hang Power Cleans, 45/32.5 kg\n10/8 Row Calories\n5 Hang Power Cleans, 45/32.5 kg\n\nTime cap: 18 mins"
         },
         {
           "title": "Performance",
-          "description": "Every 1 min for 16 mins, alternating between:\n15/12 Bike Erg Calories\n4 Wall Walks"
+          "description": "For time:\n50/40 Row Calories\n25 Hang Power Cleans, 65/45 kg\n40/32 Row Calories\n20 Hang Power Cleans, 65/45 kg\n30/24 Row Calories\n15 Hang Power Cleans, 65/45 kg\n20/16 Row Calories\n10 Hang Power Cleans, 65/45 kg\n10/8 Row Calories\n5 Hang Power Cleans, 65/45 kg\n\nTime cap: 18 mins"
         }
       ]
     },
     {
-      "date": "2026-11-16",
+      "date": "2026-12-08",
       "workouts": [
         {
-          "title": "Strength Cycle - Deadlift",
-          "description": "Deadlift 1x10 at 15% 1RM\nDeadlift 1x8 at 55% 1RM\nDeadlift 1x5 at 70% 1RM\nDeadlift 1x3 at 83% 1RM\nDeadlift 1x3 at 88% 1RM\nDeadlift 1x1+ at 93% 1RM\n\nRest 3 mins between sets."
+          "title": "Strength cycle - Jerk",
+          "description": "Jerk 1x10 at 15% 1RM\nJerk 1x8 at 55% 1RM\nJerk 1x5 at 70% 1RM\nJerk 1x5 at 82% 1RM\nJerk 1x3 at 86% 1RM\nJerk 1x2+ at 92% 1RM\n\nRest 3 mins between sets."
         },
         {
-          "title": "\"Launch Pad\"",
-          "description": "For total rounds and reps:\nAMRAP in 2 mins of:\n3 Hang Power Cleans, 45/30 kg\n3 Burpee Box Jumps, 24/20 in\n-- then --\nRest 1 min\n-- then --\nAMRAP in 3 mins of:\n3 Hang Power Cleans, 45/30 kg\n3 Burpee Box Jumps, 24/20 in\n-- then --\nRest 1 min\n-- then --\nAMRAP in 4 mins of:\n3 Hang Power Cleans, 45/30 kg\n3 Burpee Box Jumps, 24/20 in\n\nFor each AMRAP, restart from 0."
+          "title": "\"Hat Trick\"",
+          "description": "For total rounds and reps:\nAMRAP in 8 mins of:\n30 Double Unders\n12 Dumbbell Push Press, 22.5/15 kg\n9 Toes-to-bars\n-- then --\nRest 4 mins\n-- then --\nAMRAP in 8 mins of:\n30 Double Unders\n16 Dumbbell Push Press, 22.5/15 kg\n9 Toes-to-bars\n\nFor each AMRAP, restart from 0."
         },
         {
           "title": "Performance",
-          "description": "For total rounds and reps:\nAMRAP in 2 mins of:\n3 Hang Power Cleans, 60/42.5 kg\n3 Burpee Box Jumps, 30/24 in\n-- then --\nRest 1 min\n-- then --\nAMRAP in 3 mins of:\n3 Hang Power Cleans, 60/42.5 kg\n3 Burpee Box Jumps, 30/24 in\n-- then --\nRest 1 min\n-- then --\nAMRAP in 4 mins of:\n3 Hang Power Cleans, 60/42.5 kg\n3 Burpee Box Jumps, 30/24 in\n\nFor each AMRAP, restart from 0."
+          "description": "For total rounds and reps:\nAMRAP in 8 mins of:\n15 Double Under Crossovers\n16 Dumbbell Push Press, 22.5/15 kg\n9 Toes-to-bars\n-- then --\nRest 4 mins\n-- then --\nAMRAP in 8 mins of:\n15 Double Under Crossovers\n16 Dumbbell Push Press, 22.5/15 kg\n9 Toes-to-bars\n\nFor each AMRAP, restart from 0."
         }
       ]
     },
     {
-      "date": "2026-11-17",
+      "date": "2026-12-09",
       "workouts": [
         {
-          "title": "Strength Cycle - Jerk",
-          "description": "Jerk 1x10 at 15% 1RM\nJerk 1x8 at 55% 1RM\nJerk 1x5 at 70% 1RM\nJerk 1x3 at 83% 1RM\nJerk 1x3 at 88% 1RM\nJerk 1x1+ at 93% 1RM\n\nRest as needed between sets."
+          "title": "Strength cycle - Back squat",
+          "description": "Back Squat 1x10 at 15% 1RM\nBack Squat 1x8 at 55% 1RM\nBack Squat 1x5 at 70% 1RM\nBack Squat 1x5 at 82% 1RM\nBack Squat 1x3 at 86% 1RM\nBack Squat 1x2+ at 92% 1RM\n\nRest as needed between sets."
         },
         {
-          "title": "\"Positivity\"",
-          "description": "For time:\n5/4 Echo Bike Calories\n5 Dumbbell Bench Press, 22.5/15 kg\n10 Double Unders\n10/8 Echo Bike Calories\n10 Dumbbell Bench Press, 22.5/15 kg\n20 Double Unders\n15/12 Echo Bike Calories\n15 Dumbbell Bench Press, 22.5/15 kg\n30 Double Unders\n20/16 Echo Bike Calories\n20 Dumbbell Bench Press, 22.5/15 kg\n40 Double Unders\n25/20 Echo Bike Calories\n25 Dumbbell Bench Press, 22.5/15 kg\n50 Double Unders"
+          "title": "\"Live Wire\"",
+          "description": "Every 3 mins for 15 mins do:\n12/10 Echo Bikes\n20 Wall Balls, 9/6 kg"
+        },
+        {
+          "title": "Performance",
+          "description": "Every 3 mins for 15 mins do:\n16/14 Echo Bikes\n20 Wall Balls, 12/9 kg"
         }
       ]
     },
     {
-      "date": "2026-11-18",
-      "workouts": [
-        {
-          "title": "Strength Cycle - Backsquat",
-          "description": "Back Squat 1x10 at 15% 1RM\nBack Squat 1x8 at 55% 1RM\nBack Squat 1x5 at 70% 1RM\nBack Squat 1x3 at 83% 1RM\nBack Squat 1x3 at 88% 1RM\nBack Squat 1x1+ at 93% 1RM\n\nRest 3 mins between sets."
-        },
-        {
-          "title": "\"Deep End\"",
-          "description": "5 rounds for time of:\n12 Ski Erg Calories\n9 Front Squats, 40/30 kg\n6 Strict Pull-ups"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-19",
+      "date": "2026-12-10",
       "workouts": []
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-11",
       "workouts": []
     },
     {
-      "date": "2026-11-21",
+      "date": "2026-12-12",
       "workouts": [
         {
-          "title": "DUO WOD \"Ascent\"",
-          "description": "For time:\nRun (Together), 600 m\n25 Synchronized Air Squats\n25 Synchronized Single Arm Devil Press, 50/35 lbs\nRun (Together), 600 m\n20 Synchronized Air Squats\n20 Synchronized Single Arm Devil Press, 50/35 lbs\nRun (Together), 600 m\n15 Synchronized Air Squats\n15 Synchronized Single Arm Devil Press, 50/35 lbs\nRun (Together), 600 m\n10 Synchronized Air Squats\n10 Synchronized Single Arm Devil Press, 50/35 lbs\nRun (Together), 600 m\n5 Synchronized Air Squats\n5 Synchronized Single Arm Devil Press, 50/35 lbs\n\nTime cap: 35 mins"
+          "title": "\"Salt Mine\"",
+          "description": "In 30 mins, for max reps of:\n120/100 Row Calories\n60 Lateral Burpee Over Rowers\n60 Alternating Dumbbell Snatches, 70/50 lbs\n60 Toes-to-bars\n60 Alternating Dumbbell Snatches, 70/50 lbs\n60 Lateral Burpee Over Rowers\nmax reps in remaining time Row Calories"
         }
       ]
     },
     {
-      "date": "2026-11-22",
+      "date": "2026-12-13",
       "workouts": [
         {
-          "title": "\"Straight Four\"",
-          "description": "4 rounds, 4 mins each, for max reps of:\n30 Alternating Dumbbell Hang Snatches, 50/35 lbs\nmax reps in remaining time Row Calories\nRest 3 mins"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-23",
-      "workouts": [
-        {
-          "title": "Strength cycle - back off week",
-          "description": "Sumo Deadlift 3-3-3-3-3\n\nUse the heaviest weight you can for each set.\nRest as needed between sets."
-        },
-        {
-          "title": "\"Hop To It\"",
-          "description": "4 rounds for time of:\n15 Hang Power Cleans, 45/30 kg\n15 Lateral Burpees\n15 Thrusters, 45/30 kg\n15 Lateral Burpees\nRest 1 min"
+          "title": "\"Baseline\"",
+          "description": "For time:\n30/27 Row Calories\n30 Push-ups\n30 Alternating Reverse Lunges\n30 V-ups\n30/27 Row Calories\n\nTime cap: 22 mins"
         },
         {
           "title": "Performance",
-          "description": "4 rounds for time of:\n15 Hang Power Cleans, 60/40 kg\n15 Lateral Burpees\n15 Thrusters, 60/40 kg\n15 Lateral Burpees\nRest 1 min"
+          "description": "For time:\n40/32 Row Calories\n40 Push-ups\n40 Alternating Reverse Lunges\n40 V-ups\n40/32 Row Calories\n\nTime cap: 22 mins"
         }
       ]
     },
     {
-      "date": "2026-11-24",
+      "date": "2026-12-14",
       "workouts": [
         {
-          "title": "Strength cycle - back off week",
-          "description": "Push Press 3-3-3-3-3\n\nUse the heaviest weight you can for each set.\nRest as needed between sets."
+          "title": "Strength cycle - Deadlift",
+          "description": "Deadlift 1x10 at 15% 1RM\nDeadlift 1x8 at 55% 1RM\nDeadlift 1x5 at 70% 1RM\nDeadlift 1x5 at 85% 1RM\nDeadlift 1x3 at 90% 1RM\nDeadlift 1x1+ at 95% 1RM\n\nRest as needed between sets."
         },
         {
-          "title": "\"Heavy freight\"",
-          "description": "For time:\n10 Dumbbell Snatches, 22.5/15 kg\n10 Ring Dips\n10 Ring Rows\n10/8 Echo Bikes\n9 Dumbbell Snatches, 22.5/15 kg\n9 Ring Dips\n9 Ring Rows\n10/8 Echo Bikes\n8 Dumbbell Snatches, 22.5/15 kg\n8 Ring Dips\n8 Ring Rows\n10/8 Echo Bikes\n7 Dumbbell Snatches, 22.5/15 kg\n7 Ring Dips\n7 Ring Rows\n10/8 Echo Bikes\n6 Dumbbell Snatches, 22.5/15 kg\n6 Ring Dips\n6 Ring Rows\n10/8 Echo Bikes\n5 Dumbbell Snatches, 22.5/15 kg\n5 Ring Dips\n5 Ring Rows\n10/8 Echo Bikes\n4 Dumbbell Snatches, 22.5/15 kg\n4 Ring Dips\n4 Ring Rows\n10/8 Echo Bikes\n3 Dumbbell Snatches, 22.5/15 kg\n3 Ring Dips\n3 Ring Rows\n10/8 Echo Bikes\n2 Dumbbell Snatches, 22.5/15 kg\n2 Ring Dips\n2 Ring Rows\n10/8 Echo Bikes\n2 Dumbbell Snatches, 22.5/15 kg\n2 Ring Dips\n2 Ring Rows\n10/8 Echo Bikes\n1 Dumbbell Snatch, 22.5/15 kg\n1 Ring Dip\n1 Ring Row\n10/8 Echo Bikes"
+          "title": "\"Assembly Line\"",
+          "description": "4 rounds for time of:\n21 Weighted Sit-ups, 12/7.5 kg\n15 Deadlifts, 50/35 kg\n9 Push Press, 50/35 kg\nRest 1 min"
         },
         {
           "title": "Performance",
-          "description": "For time:\n10 Dumbbell Snatches, 22.5/15 kg\n10 Ring Dips\n10 Ring Rows\n10/8 Echo Bikes\n9 Dumbbell Snatches, 22.5/15 kg\n9 Ring Dips\n9 Ring Rows\n10/8 Echo Bikes\n8 Dumbbell Snatches, 22.5/15 kg\n8 Ring Dips\n8 Ring Rows\n10/8 Echo Bikes\n7 Dumbbell Snatches, 22.5/15 kg\n7 Ring Dips\n7 Ring Rows\n10/8 Echo Bikes\n6 Dumbbell Snatches, 22.5/15 kg\n6 Ring Dips\n6 Ring Rows\n10/8 Echo Bikes\n5 Dumbbell Snatches, 22.5/15 kg\n5 Ring Dips\n5 Ring Rows\n10/8 Echo Bikes\n4 Dumbbell Snatches, 22.5/15 kg\n4 Ring Dips\n4 Ring Rows\n10/8 Echo Bikes\n3 Dumbbell Snatches, 22.5/15 kg\n3 Ring Dips\n3 Ring Rows\n10/8 Echo Bikes\n2 Dumbbell Snatches, 22.5/15 kg\n2 Ring Dips\n2 Ring Rows\n10/8 Echo Bikes\n2 Dumbbell Snatches, 22.5/15 kg\n2 Ring Dips\n2 Ring Rows\n10/8 Echo Bikes\n1 Dumbbell Snatch, 22.5/15 kg\n1 Ring Dip\n1 Ring Row\n10/8 Echo Bikes"
+          "description": "4 rounds for time of:\n21 Weighted Sit-ups, 17.5/12.5 kg\n15 Deadlifts, 60/45 kg\n9 Push Press, 60/45 kg\nRest 1 min"
         }
       ]
     },
     {
-      "date": "2026-11-25",
+      "date": "2026-12-15",
       "workouts": [
         {
-          "title": "Strength cycle - back off week",
-          "description": "Front Squat 3-3-3-3-3\n\nUse the heaviest weight you can for each set.\nRest as needed between sets."
+          "title": "Strength cycle - Jerk",
+          "description": "Jerk 1x10 at 15% 1RM\nJerk 1x8 at 55% 1RM\nJerk 1x5 at 70% 1RM\nJerk 1x5 at 85% 1RM\nJerk 1x5 at 90% 1RM\nJerk 1x1+ at 95% 1RM\n\nRest 3 mins between sets."
         },
         {
-          "title": "\"Gearbox\"",
-          "description": "6 rounds for time of:\nRun, 200 m\n20 Single Leg V-ups\nSingle Arm Dumbbell Overhead Walking Lunge, 50/35 lbs, 10 m\nSingle Arm Dumbbell Overhead Walking Lunge, 50/35 lbs, 10 m"
+          "title": "\"Prime Suspect\"",
+          "description": "For time:\n7 Hang Power Cleans, 60/45 kg\n7 Ring Push-ups\n5 Hang Power Cleans, 60/45 kg\n5 Ring Push-ups\n3 Hang Power Cleans, 60/45 kg\n3 Ring Push-ups\n9 Hang Power Cleans, 50/40 kg\n9 Ring Push-ups\n7 Hang Power Cleans, 50/40 kg\n7 Ring Push-ups\n5 Hang Power Cleans, 50/40 kg\n5 Ring Push-ups\n11 Hang Power Cleans, 45/30 kg\n11 Ring Push-ups\n9 Hang Power Cleans, 45/30 kg\n9 Ring Push-ups\n7 Hang Power Cleans, 45/30 kg\n7 Ring Push-ups"
         },
         {
           "title": "Performance",
-          "description": "6 rounds for time of:\nRun, 200 m\n20 GHD Sit-ups\nSingle Arm Dumbbell Overhead Walking Lunge, 50/35 lbs, 10 m\nSingle Arm Dumbbell Overhead Walking Lunge, 50/35 lbs, 10 m"
+          "description": "For time:\n7 Hang Power Cleans, 85/55 kg\n7 Ring Dips\n5 Hang Power Cleans, 85/55 kg\n5 Ring Dips\n3 Hang Power Cleans, 85/55 kg\n3 Ring Dips\n9 Hang Power Cleans, 70/45 kg\n9 Ring Dips\n7 Hang Power Cleans, 70/45 kg\n7 Ring Dips\n5 Hang Power Cleans, 70/45 kg\n5 Ring Dips\n11 Hang Power Cleans, 60/40 kg\n11 Ring Dips\n9 Hang Power Cleans, 60/40 kg\n9 Ring Dips\n7 Hang Power Cleans, 60/40 kg\n7 Ring Dips"
         }
       ]
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-12-16",
+      "workouts": [
+        {
+          "title": "Strength cycle - Back squat",
+          "description": "Back Squat 1x10 at 15% 1RM\nBack Squat 1x8 at 55% 1RM\nBack Squat 1x5 at 70% 1RM\nBack Squat 1x5 at 85% 1RM\nBack Squat 1x3 at 90% 1RM\nBack Squat 1x1+ at 95% 1RM\n\nRest as needed between sets."
+        },
+        {
+          "title": "\"Quad Squad\"",
+          "description": "For time:\n3 rounds of:\n12/9 Echo Bike Calories\n12 Thrusters, 45/30 kg\n-- then --\nRest 1 min\n-- then --\n3 rounds of:\n12/9 Echo Bike Calories\n12 Jumping Lunges"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
       "workouts": []
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-12-18",
       "workouts": [
         {
-          "title": "TEAMWOD \"Deception pass\"",
-          "description": "In 34 mins do:\n18x [ 1 Row, 400 m + 18 Box Jumps, 24/20 in + 9 Burpee Pull-ups ]\nthen in the remaining time, AMRAP of:\n1 Squat Clean, 85/50 kg"
-        },
-        {
-          "title": "TEAMWOD - Performance",
-          "description": "In 34 mins do:\n18x [ 1 Row, 400 m + 18 Box Jumps, 24/20 in + 9 Ring Muscle-ups ]\nthen in the remaining time, AMRAP of:\n1 Squat Clean, 110/65 kg"
+          "title": "TEAMWOD \"Cast Off\"",
+          "description": "In 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Front Squats, 30/20 kg\n-- then --\nIn 2 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Front Squats, 40/30 kg\n-- then --\nIn 2 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Front Squats, 50/35 kg\n-- then --\nIn 2 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Front Squats, 60/50 kg\n-- then --\nIn 2 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Front Squats, 70/60 kg\n-- then --\nIn 2 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Front Squats, 80/65 kg"
         }
       ]
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-12-19",
       "workouts": [
         {
-          "title": "DUO WOD \"Salt & Sweat\"",
-          "description": "10 rounds for time of:\nBike Erg, 1000 m\n20 Single Arm Dumbbell Hang Clean & Jerks, 22.5/15 kg\n4 Rope Climbs"
+          "title": "\"Sasquatch\"",
+          "description": "5 rounds for time of:\nPartner Run, 600 m\n60 Dumbbell Snatches, 22.5/15 kg\n6 Rope Climbs, pick height"
         },
         {
           "title": "Performance",
-          "description": "10 rounds for time of:\nBike Erg, 1000 m\n20 Double Dumbbell Hang Clean & Jerks, 22.5/15 kg\n4 Rope Climbs"
+          "description": "5 rounds for time of:\nPartner Run, 600 m\n60 Dumbbell Snatches, 30/20 kg\n6 Legless Rope Climbs, pick height"
         }
       ]
     }
