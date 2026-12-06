@@ -107,7 +107,7 @@ def main():
             '"sets":3,"reps":"8-12","note":"short Dutch cue"}]},'
             '"B":{"summary":"Dutch 1-3 sentences","exercises":[{"name":"exercise from list",'
             '"sets":2,"reps":"10-12","note":"short Dutch cue"}]}}. '
-            Day A Sunday: 5-7 exercises, 2-3 sets each, 45-60 minutes including warm-up; the app separately provides an optional 30-minute quick session. Day B Wednesday: 7-8 exercises, typically 20-24 working sets total, 2-4 sets each, target 50-60 minutes including warm-up, rest and transitions. The athlete reported finishing a previous Wednesday session in 35 minutes; add 1-2 useful accessory exercises rather than artificially prolonging rest. Prioritize upper-body hypertrophy, avoid redundant or excessive loading around CrossFit, and adjust exercise selection autonomously each week. Write summaries and notes in Dutch. "
+            "Day A Sunday: 5-7 exercises, 2-3 sets each, 45-60 minutes including warm-up; the app separately provides an optional 30-minute quick session. Day B Wednesday: 7-8 exercises, typically 20-24 working sets total, 2-4 sets each, target 50-60 minutes including warm-up, rest and transitions. The athlete reported finishing a previous Wednesday session in 35 minutes; add 1-2 useful accessory exercises rather than artificially prolonging rest. Prioritize upper-body hypertrophy, avoid redundant or excessive loading around CrossFit, and adjust exercise selection autonomously each week. Write summaries and notes in Dutch. "
             "Only output the JSON object."
         )
         payload = json.dumps({
