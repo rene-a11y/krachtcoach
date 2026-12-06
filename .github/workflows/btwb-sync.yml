@@ -1,6 +1,9 @@
 name: Synchroniseer BTWB WODs
 
 on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/btwb-sync.yml']
   workflow_dispatch:
   schedule:
     - cron: '15 4 * * *'
