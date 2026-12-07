@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-06T20:50:33.914409+01:00",
+  "updated_at": "2026-12-07T16:29:44.905245+01:00",
   "days": [
-    {
-      "date": "2026-12-06",
-      "workouts": [
-        {
-          "title": "\"Triple Time\"",
-          "description": "For time:\n30/24 Bike Erg Calories\n-- then --\n25 Hand Release Push-ups\n25 V-ups\n15 Hand Release Push-ups\n15 V-ups\n10 Hand Release Push-ups\n10 V-ups\n-- then --\n30/24 Bike Erg Calories"
-        }
-      ]
-    },
     {
       "date": "2026-12-07",
       "workouts": [
@@ -161,6 +152,15 @@
         {
           "title": "Performance",
           "description": "5 rounds for time of:\nPartner Run, 600 m\n60 Dumbbell Snatches, 30/20 kg\n6 Legless Rope Climbs, pick height"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "workouts": [
+        {
+          "title": "\"Idle\"",
+          "description": "Every 1 min for 20 mins, alternating between:\n10/8 Bike Erg Calories\n15 Sit-ups\n10/8 Row Calories\nPlank Hold, 40 secs"
         }
       ]
     }
