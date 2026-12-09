@@ -1,40 +1,6 @@
 {
-  "updated_at": "2026-12-07T16:29:44.905245+01:00",
+  "updated_at": "2026-12-09T18:57:50.244110+01:00",
   "days": [
-    {
-      "date": "2026-12-07",
-      "workouts": [
-        {
-          "title": "Strength cycle - Deadlift",
-          "description": "Deadlift 1x10 at 15% 1RM\nDeadlift 1x8 at 55% 1RM\nDeadlift 1x5 at 70% 1RM\nDeadlift 1x5 at 82% 1RM\nDeadlift 1x3 at 86% 1RM\nDeadlift 1x2+ at 92% 1RM\n\nRest as needed between sets."
-        },
-        {
-          "title": "\"Burn Down\"",
-          "description": "For time:\n50/40 Row Calories\n25 Hang Power Cleans, 45/32.5 kg\n40/32 Row Calories\n20 Hang Power Cleans, 45/32.5 kg\n30/24 Row Calories\n15 Hang Power Cleans, 45/32.5 kg\n20/16 Row Calories\n10 Hang Power Cleans, 45/32.5 kg\n10/8 Row Calories\n5 Hang Power Cleans, 45/32.5 kg\n\nTime cap: 18 mins"
-        },
-        {
-          "title": "Performance",
-          "description": "For time:\n50/40 Row Calories\n25 Hang Power Cleans, 65/45 kg\n40/32 Row Calories\n20 Hang Power Cleans, 65/45 kg\n30/24 Row Calories\n15 Hang Power Cleans, 65/45 kg\n20/16 Row Calories\n10 Hang Power Cleans, 65/45 kg\n10/8 Row Calories\n5 Hang Power Cleans, 65/45 kg\n\nTime cap: 18 mins"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "workouts": [
-        {
-          "title": "Strength cycle - Jerk",
-          "description": "Jerk 1x10 at 15% 1RM\nJerk 1x8 at 55% 1RM\nJerk 1x5 at 70% 1RM\nJerk 1x5 at 82% 1RM\nJerk 1x3 at 86% 1RM\nJerk 1x2+ at 92% 1RM\n\nRest 3 mins between sets."
-        },
-        {
-          "title": "\"Hat Trick\"",
-          "description": "For total rounds and reps:\nAMRAP in 8 mins of:\n30 Double Unders\n12 Dumbbell Push Press, 22.5/15 kg\n9 Toes-to-bars\n-- then --\nRest 4 mins\n-- then --\nAMRAP in 8 mins of:\n30 Double Unders\n16 Dumbbell Push Press, 22.5/15 kg\n9 Toes-to-bars\n\nFor each AMRAP, restart from 0."
-        },
-        {
-          "title": "Performance",
-          "description": "For total rounds and reps:\nAMRAP in 8 mins of:\n15 Double Under Crossovers\n16 Dumbbell Push Press, 22.5/15 kg\n9 Toes-to-bars\n-- then --\nRest 4 mins\n-- then --\nAMRAP in 8 mins of:\n15 Double Under Crossovers\n16 Dumbbell Push Press, 22.5/15 kg\n9 Toes-to-bars\n\nFor each AMRAP, restart from 0."
-        }
-      ]
-    },
     {
       "date": "2026-12-09",
       "workouts": [
@@ -161,6 +127,24 @@
         {
           "title": "\"Idle\"",
           "description": "Every 1 min for 20 mins, alternating between:\n10/8 Bike Erg Calories\n15 Sit-ups\n10/8 Row Calories\nPlank Hold, 40 secs"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "workouts": [
+        {
+          "title": "Retest 1RM deadlift",
+          "description": "Log your best Deadlift 1 rep max lift.\n\nOnly log the heaviest 1 rep. Do not include sets prior to it."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "workouts": [
+        {
+          "title": "Retest 1RM test Jerk",
+          "description": "Record your best Jerk 1 rep max lift.\n\nOnly include the heaviest 1 rep, do not include sets prior to it."
         }
       ]
     }
