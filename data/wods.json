@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-12-09T18:57:50.244110+01:00",
+  "updated_at": "2026-12-10T20:46:06.801311+01:00",
   "days": [
-    {
-      "date": "2026-12-09",
-      "workouts": [
-        {
-          "title": "Strength cycle - Back squat",
-          "description": "Back Squat 1x10 at 15% 1RM\nBack Squat 1x8 at 55% 1RM\nBack Squat 1x5 at 70% 1RM\nBack Squat 1x5 at 82% 1RM\nBack Squat 1x3 at 86% 1RM\nBack Squat 1x2+ at 92% 1RM\n\nRest as needed between sets."
-        },
-        {
-          "title": "\"Live Wire\"",
-          "description": "Every 3 mins for 15 mins do:\n12/10 Echo Bikes\n20 Wall Balls, 9/6 kg"
-        },
-        {
-          "title": "Performance",
-          "description": "Every 3 mins for 15 mins do:\n16/14 Echo Bikes\n20 Wall Balls, 12/9 kg"
-        }
-      ]
-    },
     {
       "date": "2026-12-10",
       "workouts": []
@@ -145,6 +128,15 @@
         {
           "title": "Retest 1RM test Jerk",
           "description": "Record your best Jerk 1 rep max lift.\n\nOnly include the heaviest 1 rep, do not include sets prior to it."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "workouts": [
+        {
+          "title": "Retest 1RM test Back squat",
+          "description": "Log your best Back Squat 1 rep max lift.\n\nOnly log the heaviest 1 rep, do not include sets prior to it."
         }
       ]
     }
