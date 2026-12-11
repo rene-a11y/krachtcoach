@@ -1,10 +1,6 @@
 {
-  "updated_at": "2026-12-10T20:46:06.801311+01:00",
+  "updated_at": "2026-12-11T21:58:22.072705+01:00",
   "days": [
-    {
-      "date": "2026-12-10",
-      "workouts": []
-    },
     {
       "date": "2026-12-11",
       "workouts": []
@@ -139,6 +135,10 @@
           "description": "Log your best Back Squat 1 rep max lift.\n\nOnly log the heaviest 1 rep, do not include sets prior to it."
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "workouts": []
     }
   ]
 }
