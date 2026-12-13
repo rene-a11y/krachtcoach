@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-12T20:43:42.762635+01:00",
+  "updated_at": "2026-12-13T20:09:56.259156+01:00",
   "days": [
-    {
-      "date": "2026-12-12",
-      "workouts": [
-        {
-          "title": "\"Salt Mine\"",
-          "description": "In 30 mins, for max reps of:\n120/100 Row Calories\n60 Lateral Burpee Over Rowers\n60 Alternating Dumbbell Snatches, 70/50 lbs\n60 Toes-to-bars\n60 Alternating Dumbbell Snatches, 70/50 lbs\n60 Lateral Burpee Over Rowers\nmax reps in remaining time Row Calories"
-        }
-      ]
-    },
     {
       "date": "2026-12-13",
       "workouts": [
@@ -138,6 +129,10 @@
     },
     {
       "date": "2026-12-25",
+      "workouts": []
+    },
+    {
+      "date": "2026-12-26",
       "workouts": []
     }
   ]
