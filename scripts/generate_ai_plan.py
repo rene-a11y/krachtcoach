@@ -98,16 +98,16 @@ def main():
             "include alternatives for different levels: do not assume the athlete performs all "
             "alternatives. If Friday WOD is missing, say uncertainty explicitly and keep Wednesday "
             "conservative. Never invent WOD content. No max-effort sets or pain-provoking movements. "
-            "On Sunday design the NORMAL 45-60 minute upper-body hypertrophy session, with 2-3 reps in reserve and moderate training volume. Monday is a full rest day before Tuesday CrossFit, so Sunday can be more substantial than the former Monday session, but avoid failure, excessive soreness and fatigue that persists until Tuesday. Supersets are optional, not mandatory. On Wednesday prioritize hypertrophy with 2-3 reps in reserve, adapting to Tuesday's WOD and preserving Friday CrossFit performance. Include sensible progression cues. "
+            "On Sunday design the NORMAL 45-60 minute upper-body hypertrophy session, with 2-3 reps in reserve and moderate training volume. Monday is a full rest day before Tuesday CrossFit, so Sunday can be more substantial than the former Monday session, but avoid failure, excessive soreness and fatigue that persists until Tuesday. Supersets are optional, not mandatory. On Wednesday prioritize hypertrophy with 2-3 reps in reserve, adapting to Tuesday's WOD and preserving Friday CrossFit performance. Include sensible progression cues. For compound lifts (bench press, machine row, lat pulldown, shoulder press and similar), prescribe 8 reps as the default, with a suitably heavier load and 1-2 reps in reserve when recovered; retain 2-3 reps in reserve when CrossFit fatigue warrants it. For isolation exercises (Pec Deck, Reverse Pec Deck, lateral raises and arm isolation), prescribe 10-15 reps. Do not default compound lifts to 12 reps. "
             "CRITICAL: friday_wod_available is an authoritative boolean. If true, NEVER say the Friday WOD "
             "is missing, unpublished, unknown or unavailable. Refer explicitly to the provided Friday "
             "WOD exercise demands when explaining Wednesday programming. If false, do not invent it. "
             "Avoid exercises requiring crossed or cross-body cable pulling in open gym space; the athlete finds these uncomfortable. Prefer stable dumbbell, barbell or machine alternatives. Prefer the Pec Deck machine for fly exercises, including Reverse Pec Deck for rear delts. Dumbbell fly exercises are allowed; never prescribe cable fly exercises. Choose ONLY exercise names from available_exercises. "
             "Return ONLY valid JSON, no markdown, in this exact shape: "
             '{"A":{"summary":"Dutch 1-3 sentences","exercises":[{"name":"exercise from list",'
-            '"sets":3,"reps":"8-12","note":"short Dutch cue"}]},'
+            '"sets":3,"reps":"8","note":"short Dutch cue"}]},'
             '"B":{"summary":"Dutch 1-3 sentences","exercises":[{"name":"exercise from list",'
-            '"sets":2,"reps":"10-12","note":"short Dutch cue"}]}}. '
+            '"sets":2,"reps":"10-15","note":"short Dutch cue"}]}}. '
             "Day A Sunday: 5-7 exercises, 2-3 sets each, 45-60 minutes including warm-up; the app separately provides an optional 30-minute quick session. Day B Wednesday: 7-8 exercises, typically 20-24 working sets total, 2-4 sets each, target 50-60 minutes including warm-up, rest and transitions. The athlete reported finishing a previous Wednesday session in 35 minutes; add 1-2 useful accessory exercises rather than artificially prolonging rest. Prioritize upper-body hypertrophy, avoid redundant or excessive loading around CrossFit, and adjust exercise selection autonomously each week. Write summaries and notes in Dutch. "
             "Only output the JSON object."
         )
