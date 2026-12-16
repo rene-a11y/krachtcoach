@@ -1,40 +1,6 @@
 {
-  "updated_at": "2026-12-14T21:59:22.749336+01:00",
+  "updated_at": "2026-12-16T01:26:52.819960+01:00",
   "days": [
-    {
-      "date": "2026-12-14",
-      "workouts": [
-        {
-          "title": "Strength cycle - Deadlift",
-          "description": "Deadlift 1x10 at 15% 1RM\nDeadlift 1x8 at 55% 1RM\nDeadlift 1x5 at 70% 1RM\nDeadlift 1x5 at 85% 1RM\nDeadlift 1x3 at 90% 1RM\nDeadlift 1x1+ at 95% 1RM\n\nRest as needed between sets."
-        },
-        {
-          "title": "\"Assembly Line\"",
-          "description": "4 rounds for time of:\n21 Weighted Sit-ups, 12/7.5 kg\n15 Deadlifts, 50/35 kg\n9 Push Press, 50/35 kg\nRest 1 min"
-        },
-        {
-          "title": "Performance",
-          "description": "4 rounds for time of:\n21 Weighted Sit-ups, 17.5/12.5 kg\n15 Deadlifts, 60/45 kg\n9 Push Press, 60/45 kg\nRest 1 min"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "workouts": [
-        {
-          "title": "Strength cycle - Jerk",
-          "description": "Jerk 1x10 at 15% 1RM\nJerk 1x8 at 55% 1RM\nJerk 1x5 at 70% 1RM\nJerk 1x5 at 85% 1RM\nJerk 1x5 at 90% 1RM\nJerk 1x1+ at 95% 1RM\n\nRest 3 mins between sets."
-        },
-        {
-          "title": "\"Prime Suspect\"",
-          "description": "For time:\n7 Hang Power Cleans, 60/45 kg\n7 Ring Push-ups\n5 Hang Power Cleans, 60/45 kg\n5 Ring Push-ups\n3 Hang Power Cleans, 60/45 kg\n3 Ring Push-ups\n9 Hang Power Cleans, 50/40 kg\n9 Ring Push-ups\n7 Hang Power Cleans, 50/40 kg\n7 Ring Push-ups\n5 Hang Power Cleans, 50/40 kg\n5 Ring Push-ups\n11 Hang Power Cleans, 45/30 kg\n11 Ring Push-ups\n9 Hang Power Cleans, 45/30 kg\n9 Ring Push-ups\n7 Hang Power Cleans, 45/30 kg\n7 Ring Push-ups"
-        },
-        {
-          "title": "Performance",
-          "description": "For time:\n7 Hang Power Cleans, 85/55 kg\n7 Ring Dips\n5 Hang Power Cleans, 85/55 kg\n5 Ring Dips\n3 Hang Power Cleans, 85/55 kg\n3 Ring Dips\n9 Hang Power Cleans, 70/45 kg\n9 Ring Dips\n7 Hang Power Cleans, 70/45 kg\n7 Ring Dips\n5 Hang Power Cleans, 70/45 kg\n5 Ring Dips\n11 Hang Power Cleans, 60/40 kg\n11 Ring Dips\n9 Hang Power Cleans, 60/40 kg\n9 Ring Dips\n7 Hang Power Cleans, 60/40 kg\n7 Ring Dips"
-        }
-      ]
-    },
     {
       "date": "2026-12-16",
       "workouts": [
@@ -128,6 +94,14 @@
     },
     {
       "date": "2026-12-27",
+      "workouts": []
+    },
+    {
+      "date": "2026-12-28",
+      "workouts": []
+    },
+    {
+      "date": "2026-12-29",
       "workouts": []
     }
   ]
