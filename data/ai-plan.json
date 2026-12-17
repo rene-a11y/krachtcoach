@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-16T16:27:59.775478+01:00",
+  "generated_at": "2026-12-17T12:01:00.003512+01:00",
   "model": "claude-sonnet-4-6",
   "weeks": [
     {
       "week_start": "2026-12-14",
       "week_end": "2026-12-20",
       "A": {
-        "summary": "Stevige hypertrofiesessie op zondag met voldoende volume voor borst, rug en schouders. Maandag volledig rust, zodat je fris aan de dinsdag CrossFit begint. Houd 2-3 herhalingen in reserve op elk werkset.",
+        "summary": "Stevige hypertrofiesessie op zondag met voldoende volume voor borst, rug en schouders. Maandag is volledige rust, dus je mag hier iets meer gas geven dan normaal — maar blijf altijd 2-3 herhalingen verwijderd van falen zodat je dinsdag fris aan de CrossFit begint.",
         "exercises": [
           {
             "name": "Barbell bench press",
             "sets": 3,
             "reps": "8",
-            "note": "Kies een gewicht waarbij je de laatste herhaling gecontroleerd uitvoert met 2-3 reps in reserve; verhoog volgende week 2,5 kg als alle sets soepel gaan.",
+            "note": "Kies een gewicht waarbij rep 8 stevig voelt maar technisch blijft; 2 reps in reserve als je goed hersteld bent, anders 3.",
             "icon": "🏋️",
             "focus": "Borst"
           },
@@ -20,7 +20,7 @@
             "name": "Lat pulldown",
             "sets": 3,
             "reps": "8",
-            "note": "Trek de stang naar je sleutelbeen, houd de ellebogen laag en gecontroleerd terug omhoog; focus op rugbreedte.",
+            "note": "Stuur de stang naar je borstbeen, houd je romp stabiel; 2-3 reps in reserve.",
             "icon": "↙️",
             "focus": "Brede rug"
           },
@@ -28,7 +28,7 @@
             "name": "Incline dumbbell press",
             "sets": 3,
             "reps": "8",
-            "note": "Bank op 30-45 graden, dumbbells met neutrale grip omhoog; stop 2-3 reps voor falen voor maximale herstelkwaliteit.",
+            "note": "Bank op 30-45°, ellebogen licht naar binnen; focus op de bovenste borst.",
             "icon": "💪",
             "focus": "Bovenborst"
           },
@@ -36,7 +36,7 @@
             "name": "Chest-supported machine row",
             "sets": 3,
             "reps": "8",
-            "note": "Borst stevig tegen de steun, trek de ellebogen ver naar achteren; houdt de schouderbladen samen aan het einde van de beweging.",
+            "note": "Trek de handvatten naar je navel, knijp je schouderbladen samen aan het einde van de beweging.",
             "icon": "🚣",
             "focus": "Rugdikte"
           },
@@ -44,7 +44,7 @@
             "name": "Dumbbell lateral raise",
             "sets": 3,
             "reps": "12-15",
-            "note": "Licht gewicht, langzame excentrische fase; stop zodra de trapeziusspieren het overnemen.",
+            "note": "Licht gewicht, gecontroleerde negatief van 2-3 seconden; stop net onder schouderhoogte.",
             "icon": "🙆",
             "focus": "Zijkant schouders"
           },
@@ -52,52 +52,60 @@
             "name": "Pec Deck Machine",
             "sets": 3,
             "reps": "12-15",
-            "note": "Gecontroleerde sluiting en langzame opening; ideaal als afronding voor de borst zonder extra gewrichtsbelasting.",
+            "note": "Volledige stretch aan het begin, korte pauze bij maximale contractie; geen momentum.",
             "icon": "💪",
             "focus": "Borst"
           },
           {
-            "name": "Hammer curl",
+            "name": "Face pull",
             "sets": 2,
-            "reps": "12-15",
-            "note": "Neutrale grip traint zowel brachialis als brachioradialis; rustig tempo, geen slingeren.",
-            "icon": "💪",
-            "focus": "Biceps"
+            "reps": "15",
+            "note": "Trek naar je voorhoofd met externe rotatie; lage belasting, hoge kwaliteit — goed voor schoudergezondheid.",
+            "icon": "🪽",
+            "focus": "Achterste schouder"
           }
         ]
       },
       "B": {
-        "summary": "De vrijdag-WOD is dezelfde 'Cast Off' teamwod als dinsdag, met opnieuw veel strict pull-ups en burpee box jump overs. Woensdag vermijden we daarom directe lat-dominante trekoefeningen en zwaar verticaal trekwerk, en kiezen we voor horizontale rug, borst, schouders en armen. Houd 2-3 reps in reserve op alle sets zodat je vrijdag fris en sterk aan de pull-ups begint.",
+        "summary": "De vrijdag-WOD is dezelfde 'Cast Off' als vrijdag: opnieuw veel strict pull-ups en burpee box jump overs, wat betekent dat lats, biceps en schouders vrijdag opnieuw zwaar worden belast. Woensdag vermijden we directe lat- en bicepsbelasting die herstel richting vrijdag in gevaar brengt, en leggen we de nadruk op borst, rear delts, triceps en zijdelinge schouders. Dinsdag-WOD bevat ook strict pull-ups en burpees, dus houd het volume op de rug beperkt en kies voor ondersteunde, gecontroleerde varianten.",
         "exercises": [
           {
             "name": "Barbell bench press",
             "sets": 4,
             "reps": "8",
-            "note": "Primaire compound voor borst; kies een gewicht met 2-3 reps in reserve, geen maximale inspanning gezien de dubbele WOD-week.",
+            "note": "Primaire compound voor borst; als dinsdag zwaar was, blijf op 3 reps in reserve en verlaag het gewicht ten opzichte van zondag.",
             "icon": "🏋️",
             "focus": "Borst"
-          },
-          {
-            "name": "Chest-supported machine row",
-            "sets": 4,
-            "reps": "8",
-            "note": "Horizontaal trekwerk belast de lats minimaal vergeleken met pull-ups; veilige rugdiktetraining zonder de vrijdag te compromitteren.",
-            "icon": "🚣",
-            "focus": "Rugdikte"
           },
           {
             "name": "Incline dumbbell press",
             "sets": 3,
             "reps": "8",
-            "note": "Bovenste borst aanvullen na de bankdruk; houd de ellebogen iets naar binnen voor minder schouderbelasting.",
+            "note": "Bovenste borst aanvullen na de flat bench; gecontroleerde negatief, geen stuiteren onderaan.",
             "icon": "💪",
             "focus": "Bovenborst"
+          },
+          {
+            "name": "Pec Deck Machine",
+            "sets": 3,
+            "reps": "12-15",
+            "note": "Isolatie voor de borst zonder extra belasting op lats of biceps; focus op de squeeze.",
+            "icon": "💪",
+            "focus": "Borst"
+          },
+          {
+            "name": "Chest-supported machine row",
+            "sets": 3,
+            "reps": "8",
+            "note": "Ondersteunde rij minimaliseert rugvermoeidheid; houd het gewicht conservatief gezien de pull-up belasting van dinsdag én vrijdag.",
+            "icon": "🚣",
+            "focus": "Rugdikte"
           },
           {
             "name": "Reverse Pec Deck",
             "sets": 3,
             "reps": "12-15",
-            "note": "Achterste deltaspier en rhomboïden; lage belasting op de lats, ideaal als rug-accessoire voor deze week.",
+            "note": "Rear delts en bovenrug; lage belasting op biceps en lats — ideaal voor deze week.",
             "icon": "🪽",
             "focus": "Achterste schouder"
           },
@@ -105,33 +113,25 @@
             "name": "Dumbbell lateral raise",
             "sets": 3,
             "reps": "12-15",
-            "note": "Zijdelinge deltakop; licht gewicht, gecontroleerde beweging, geen compensatie met de rug.",
+            "note": "Zijdelinge schouders; gebruik hetzelfde of iets zwaarder gewicht dan zondag als je je goed voelt.",
             "icon": "🙆",
             "focus": "Zijkant schouders"
-          },
-          {
-            "name": "Face pull",
-            "sets": 3,
-            "reps": "12-15",
-            "note": "Trek naar het gezicht met externe rotatie; ondersteunt schoudergezondheid en traint achterste delt zonder de lats te belasten.",
-            "icon": "🪽",
-            "focus": "Achterste schouder"
           },
           {
             "name": "Cable triceps pushdown",
             "sets": 3,
             "reps": "12-15",
-            "note": "Ellebogen gefixeerd naast het lichaam; triceps zijn weinig belast door de WODs, dus hier is ruimte voor goed volume.",
+            "note": "Triceps worden weinig belast door de WODs deze week; geef hier iets meer gas, maar blijf technisch.",
             "icon": "💪",
             "focus": "Triceps"
           },
           {
-            "name": "Biceps curl",
-            "sets": 3,
-            "reps": "12-15",
-            "note": "Houd het gewicht beheersbaar; de strict pull-ups van dinsdag en vrijdag belasten de biceps al zwaar, dus stop ruim voor falen.",
-            "icon": "💪",
-            "focus": "Biceps"
+            "name": "Face pull",
+            "sets": 2,
+            "reps": "15",
+            "note": "Afsluiter voor schouderstabiliteit en externe rotatie; lage belasting, hoge kwaliteit — beschermt je schouders richting vrijdag.",
+            "icon": "🪽",
+            "focus": "Achterste schouder"
           }
         ]
       }
@@ -140,13 +140,13 @@
       "week_start": "2026-12-21",
       "week_end": "2026-12-27",
       "A": {
-        "summary": "Stevige hypertrofiesessie op zondag met focus op borst, rugbreedte en schouders. Maandag is volledige rust, dus je mag hier iets meer volume pakken dan normaal — maar blijf 2-3 herhalingen van falen verwijderd en vermijd overmatige spierpijn richting dinsdag.",
+        "summary": "Normale upper-body hypertrofiesessie van 45-60 minuten. Maandag is volledige rust, dus je mag vandaag iets meer volume pakken — blijf wel 2-3 herhalingen van falen verwijderd en vermijd overmatige spierpijn richting dinsdag.",
         "exercises": [
           {
             "name": "Barbell bench press",
             "sets": 3,
             "reps": "8",
-            "note": "Kies een gewicht waarbij je de laatste herhaling gecontroleerd uitvoert maar nog 2-3 reps over hebt. Progressie: verhoog gewicht als alle 3 sets vlot gaan.",
+            "note": "Solide basisoefening; kies een gewicht waarbij de laatste herhaling uitdagend maar technisch schoon is. Bij goede herstel mag je iets zwaarder dan vorige week.",
             "icon": "🏋️",
             "focus": "Borst"
           },
@@ -154,7 +154,7 @@
             "name": "Lat pulldown",
             "sets": 3,
             "reps": "8",
-            "note": "Stuur de stang naar je borstbeen en knijp je schouderbladen samen onderaan. Rustige negatief van 2-3 seconden.",
+            "note": "Volle bewegingsuitslag, schouderbladen omlaag en samen aan het einde. Stabiel tempo, geen schommelbeweging.",
             "icon": "↙️",
             "focus": "Brede rug"
           },
@@ -162,7 +162,7 @@
             "name": "Incline dumbbell press",
             "sets": 3,
             "reps": "8",
-            "note": "Bank op 30-45 graden. Focus op de bovenste borst; stop net voor lockout om spanning te houden.",
+            "note": "Lichte hoek (30-45°) voor bovenste borst. Controleer de excentrische fase; stop 2-3 herhalingen voor falen.",
             "icon": "💪",
             "focus": "Bovenborst"
           },
@@ -170,7 +170,7 @@
             "name": "Chest-supported machine row",
             "sets": 3,
             "reps": "8",
-            "note": "Borst stevig tegen de steun, ellebogen langs het lichaam. Knijp de rugspieren samen in de eindpositie.",
+            "note": "Borst stevig tegen de steun, ellebogen langs het lichaam trekken voor dikte mid-rug. Rustig teruglaten.",
             "icon": "🚣",
             "focus": "Rugdikte"
           },
@@ -178,7 +178,7 @@
             "name": "Dumbbell lateral raise",
             "sets": 3,
             "reps": "12-15",
-            "note": "Licht gewicht, gecontroleerde beweging. Hef tot schouderhoogte en laat langzaam zakken — geen slingeren.",
+            "note": "Licht gewicht, gecontroleerde beweging tot schouderhoogte. Geen momentum; focus op de zijdelinge deltakop.",
             "icon": "🙆",
             "focus": "Zijkant schouders"
           },
@@ -186,7 +186,7 @@
             "name": "Pec Deck Machine",
             "sets": 2,
             "reps": "12-15",
-            "note": "Isolatie voor de borst als afsluiter. Houd de spanning op de borst, niet op de schouders.",
+            "note": "Isolatie voor de borst na het persen. Houd een lichte buiging in de ellebogen en voel de rek aan het begin.",
             "icon": "💪",
             "focus": "Borst"
           },
@@ -194,20 +194,20 @@
             "name": "Hammer curl",
             "sets": 2,
             "reps": "10-12",
-            "note": "Neutrale grip, beide armen tegelijk of afwisselend. Rustige negatief voor extra stimulus.",
+            "note": "Neutrale greep traint brachialis en onderarm. Rustig omlaag voor extra stimulus.",
             "icon": "💪",
             "focus": "Biceps"
           }
         ]
       },
       "B": {
-        "summary": "De dinsdag-WOD was een 1RM Jerk-test: zwaar axiaal en schouderbelastend werk, met name voor de triceps, schouders en trapezius. Vrijdag-WOD is deze week niet beschikbaar, dus we houden woensdag conservatief qua schouderdruk maar pakken wel degelijk volume op borst, rug en armen. Geen overhead pressing vandaag — de schouders hebben rust na de jerks.",
+        "summary": "Dinsdag stond een 1RM Jerk-test op het programma — een zwaar neuraal en schouderbellastend moment. Vrijdag is onbekend, dus we houden het conservatief: voldoende volume voor hypertrofie, maar geen overbelasting van schouders of triceps die al moe kunnen zijn van het jerken. Focus op borst, rugbreedte en -dikte, en armen; laterale schouderwerk wordt beperkt gehouden.",
         "exercises": [
           {
             "name": "Barbell bench press",
             "sets": 3,
             "reps": "8",
-            "note": "Horizontale druk is veilig na jerks. Kies een gewicht met 2-3 reps in reserve; geen maximale inspanning vandaag.",
+            "note": "Horizontaal drukwerk belast de schouders minder dan overhead. Kies een gewicht met 2-3 herhalingen reserve; niet maximaal na de jerk-test van dinsdag.",
             "icon": "🏋️",
             "focus": "Borst"
           },
@@ -215,7 +215,7 @@
             "name": "Chest-supported machine row",
             "sets": 4,
             "reps": "8",
-            "note": "Rugdikte-prioriteit. Stabiele positie beschermt de onderrug na het zware tilwerk van dinsdag.",
+            "note": "Prioriteit voor rugdikte vandaag. Vier sets omdat de rug minder direct belast werd door de jerk dan de schouders. Stabiele techniek, volle trek.",
             "icon": "🚣",
             "focus": "Rugdikte"
           },
@@ -223,7 +223,7 @@
             "name": "Lat pulldown",
             "sets": 3,
             "reps": "8",
-            "note": "Rugbreedte aanvullen. Controleer de beweging — geen momentum, focus op de lat.",
+            "note": "Rugbreedte als aanvulling op de rij. Schouderbladen actief omlaag houden; vermijd overmatige schouderbelasting bovenaan de beweging.",
             "icon": "↙️",
             "focus": "Brede rug"
           },
@@ -231,7 +231,7 @@
             "name": "Incline dumbbell press",
             "sets": 3,
             "reps": "8",
-            "note": "Bovenste borst als aanvulling op de flat bench. Schouderbelasting is hier beperkt bij correcte uitvoering.",
+            "note": "Bovenste borst als aanvulling op het bankdrukken. Lichte hoek, gecontroleerd tempo, geen geforceerde herhalingen.",
             "icon": "💪",
             "focus": "Bovenborst"
           },
@@ -239,7 +239,7 @@
             "name": "Pec Deck Machine",
             "sets": 3,
             "reps": "12-15",
-            "note": "Isolatie borst, minimale schouderbelasting. Goede aanvulling na de presses.",
+            "note": "Isolatie voor de borst zonder extra schouderbelasting. Goede rek en knijp; laat de gewichten rustig terug.",
             "icon": "💪",
             "focus": "Borst"
           },
@@ -247,7 +247,7 @@
             "name": "Reverse Pec Deck",
             "sets": 3,
             "reps": "12-15",
-            "note": "Achterste deltakop en rhomboïden. Lichte belasting, geen overhead — veilig na de jerk-test.",
+            "note": "Achterste deltakop en bovenrug. Licht gewicht na de jerk-test; focus op gevoel, niet op load.",
             "icon": "🪽",
             "focus": "Achterste schouder"
           },
@@ -255,15 +255,15 @@
             "name": "Biceps curl",
             "sets": 3,
             "reps": "10-12",
-            "note": "Supinerende curl voor de biceps. Rustige negatief, geen slingeren met de romp.",
+            "note": "Directe bicepswerk; weinig overlap met de jerk. Supineer de pols bovenaan voor maximale activatie.",
             "icon": "💪",
             "focus": "Biceps"
           },
           {
             "name": "Cable triceps pushdown",
             "sets": 3,
-            "reps": "10-12",
-            "note": "Triceps waren actief bij de jerks — houd het gewicht matig en focus op de squeeze onderaan.",
+            "reps": "12-15",
+            "note": "Triceps afsluiten met isolatiewerk. Ellebogen gefixeerd langs het lichaam; stop 2-3 herhalingen voor falen gezien de onbekende vrijdag-WOD.",
             "icon": "💪",
             "focus": "Triceps"
           }

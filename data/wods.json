@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-12-16T16:27:06.903511+01:00",
+  "updated_at": "2026-12-17T12:00:03.677939+01:00",
   "days": [
-    {
-      "date": "2026-12-16",
-      "workouts": [
-        {
-          "title": "Strength cycle - Back squat",
-          "description": "Back Squat 1x10 at 15% 1RM\nBack Squat 1x8 at 55% 1RM\nBack Squat 1x5 at 70% 1RM\nBack Squat 1x5 at 85% 1RM\nBack Squat 1x3 at 90% 1RM\nBack Squat 1x1+ at 95% 1RM\n\nRest as needed between sets."
-        },
-        {
-          "title": "\"Quad Squad\"",
-          "description": "For time:\n3 rounds of:\n12/9 Echo Bike Calories\n12 Thrusters, 45/30 kg\n-- then --\nRest 1 min\n-- then --\n3 rounds of:\n12/9 Echo Bike Calories\n12 Jumping Lunges"
-        },
-        {
-          "title": "Performance",
-          "description": "For time:\n3 rounds of:\n12/9 Echo Bike Calories\n12 Thrusters, 60/40 kg\n-- then --\nRest 1 min\n-- then --\n3 rounds of:\n12/9 Echo Bike Calories\n12 Barbell Overhead Lunges, 45/30 kg"
-        }
-      ]
-    },
     {
       "date": "2026-12-17",
       "workouts": []
@@ -102,6 +85,10 @@
     },
     {
       "date": "2026-12-29",
+      "workouts": []
+    },
+    {
+      "date": "2026-12-30",
       "workouts": []
     }
   ]
