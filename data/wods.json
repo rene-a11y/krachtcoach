@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-17T12:00:03.677939+01:00",
+  "updated_at": "2026-12-18T11:36:49.232587+01:00",
   "days": [
-    {
-      "date": "2026-12-17",
-      "workouts": []
-    },
     {
       "date": "2026-12-18",
       "workouts": [
         {
           "title": "TEAMWOD \"Cast Off\"",
-          "description": "In 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Front Squats, 30/20 kg\n-- then --\nIn 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Front Squats, 40/30 kg\n-- then --\nIn 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Front Squats, 50/35 kg\n-- then --\nIn 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Front Squats, 60/50 kg\n-- then --\nIn 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Front Squats, 70/60 kg\n-- then --\nIn 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Front Squats, 80/65 kg"
+          "description": "In 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Overhead Squats, 30/20 kg\n-- then --\nIn 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Overhead Squats, 40/30 kg\n-- then --\nIn 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Overhead Squats, 50/35 kg\n-- then --\nIn 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Overhead Squats, 55/40 kg\n-- then --\nIn 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Overhead Squats, 60/45 kg\n-- then --\nIn 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Overhead Squats, 65/50 kg"
+        },
+        {
+          "title": "Performance",
+          "description": "In 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Overhead Squats, 40/30 kg\n-- then --\nIn 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Overhead Squats, 50/40 kg\n-- then --\nIn 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Overhead Squats, 60/45 kg\n-- then --\nIn 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Overhead Squats, 65/50 kg\n-- then --\nIn 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Overhead Squats, 70/55 kg\n-- then --\nIn 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Overhead Squats, 75/60 kg"
         }
       ]
     },
@@ -89,6 +89,10 @@
     },
     {
       "date": "2026-12-30",
+      "workouts": []
+    },
+    {
+      "date": "2026-12-31",
       "workouts": []
     }
   ]
