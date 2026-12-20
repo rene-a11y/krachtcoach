@@ -1,32 +1,6 @@
 {
-  "updated_at": "2026-12-18T11:36:49.232587+01:00",
+  "updated_at": "2026-12-20T11:11:55.583060+01:00",
   "days": [
-    {
-      "date": "2026-12-18",
-      "workouts": [
-        {
-          "title": "TEAMWOD \"Cast Off\"",
-          "description": "In 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Overhead Squats, 30/20 kg\n-- then --\nIn 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Overhead Squats, 40/30 kg\n-- then --\nIn 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Overhead Squats, 50/35 kg\n-- then --\nIn 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Overhead Squats, 55/40 kg\n-- then --\nIn 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Overhead Squats, 60/45 kg\n-- then --\nIn 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Overhead Squats, 65/50 kg"
-        },
-        {
-          "title": "Performance",
-          "description": "In 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Overhead Squats, 40/30 kg\n-- then --\nIn 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Overhead Squats, 50/40 kg\n-- then --\nIn 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Overhead Squats, 60/45 kg\n-- then --\nIn 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Overhead Squats, 65/50 kg\n-- then --\nIn 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Overhead Squats, 70/55 kg\n-- then --\nIn 5 mins, for max reps of:\n27 Strict Pull-ups\n27 Burpee Box Jump Overs\nmax reps in remaining time Overhead Squats, 75/60 kg"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "workouts": [
-        {
-          "title": "\"Sasquatch\"",
-          "description": "5 rounds for time of:\nPartner Run, 600 m\n60 Dumbbell Snatches, 22.5/15 kg\n6 Rope Climbs, pick height"
-        },
-        {
-          "title": "Performance",
-          "description": "5 rounds for time of:\nPartner Run, 600 m\n60 Dumbbell Snatches, 30/20 kg\n6 Legless Rope Climbs, pick height"
-        }
-      ]
-    },
     {
       "date": "2026-12-20",
       "workouts": [
@@ -42,6 +16,14 @@
         {
           "title": "Retest 1RM deadlift",
           "description": "Log your best Deadlift 1 rep max lift.\n\nOnly log the heaviest 1 rep. Do not include sets prior to it."
+        },
+        {
+          "title": "\"Reinforced\"",
+          "description": "As many reps as possible in 11 mins of:\n1 Toes-to-bar\n9/6 Echo Bike Calories\n2 Toes-to-bars\n9/6 Echo Bike Calories\n3 Toes-to-bars\n9/6 Echo Bike Calories\n4 Toes-to-bars\n9/6 Echo Bike Calories\n5 Toes-to-bars\n9/6 Echo Bike Calories\n6 Toes-to-bars\n9/6 Echo Bike Calories\n7 Toes-to-bars\n9/6 Echo Bike Calories\n8 Toes-to-bars\n9/6 Echo Bike Calories\n9 Toes-to-bars\n9/6 Echo Bike Calories\n10 Toes-to-bars\n9/6 Echo Bike Calories\n11 Toes-to-bars\n9/6 Echo Bike Calories\n12 Toes-to-bars\n9/6 Echo Bike Calories\n13 Toes-to-bars\n9/6 Echo Bike Calories\n14 Toes-to-bars\n9/6 Echo Bike Calories\n15 Toes-to-bars\n9/6 Echo Bike Calories"
+        },
+        {
+          "title": "Performance",
+          "description": "As many reps as possible in 11 mins of:\n1 Toes-to-bar\n12/9 Echo Bike Calories\n2 Toes-to-bars\n12/9 Echo Bike Calories\n3 Toes-to-bars\n12/9 Echo Bike Calories\n4 Toes-to-bars\n12/9 Echo Bike Calories\n5 Toes-to-bars\n12/9 Echo Bike Calories\n6 Toes-to-bars\n12/9 Echo Bike Calories\n7 Toes-to-bars\n12/9 Echo Bike Calories\n8 Toes-to-bars\n12/9 Echo Bike Calories\n9 Toes-to-bars\n12/9 Echo Bike Calories\n10 Toes-to-bars\n12/9 Echo Bike Calories\n11 Toes-to-bars\n12/9 Echo Bike Calories\n12 Toes-to-bars\n12/9 Echo Bike Calories\n13 Toes-to-bars\n12/9 Echo Bike Calories\n14 Toes-to-bars\n12/9 Echo Bike Calories\n15 Toes-to-bars\n12/9 Echo Bike Calories"
         }
       ]
     },
@@ -93,6 +75,14 @@
     },
     {
       "date": "2026-12-31",
+      "workouts": []
+    },
+    {
+      "date": "2027-01-01",
+      "workouts": []
+    },
+    {
+      "date": "2027-01-02",
       "workouts": []
     }
   ]
