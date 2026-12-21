@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-20T11:11:55.583060+01:00",
+  "updated_at": "2026-12-21T12:53:49.807556+01:00",
   "days": [
-    {
-      "date": "2026-12-20",
-      "workouts": [
-        {
-          "title": "\"Idle\"",
-          "description": "Every 1 min for 20 mins, alternating between:\n10/8 Bike Erg Calories\n15 Sit-ups\n10/8 Row Calories\nPlank Hold, 40 secs"
-        }
-      ]
-    },
     {
       "date": "2026-12-21",
       "workouts": [
@@ -83,6 +74,10 @@
     },
     {
       "date": "2027-01-02",
+      "workouts": []
+    },
+    {
+      "date": "2027-01-03",
       "workouts": []
     }
   ]
