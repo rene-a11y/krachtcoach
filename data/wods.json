@@ -1,29 +1,20 @@
 {
-  "updated_at": "2026-12-21T12:53:49.807556+01:00",
+  "updated_at": "2026-12-22T12:41:21.303459+01:00",
   "days": [
-    {
-      "date": "2026-12-21",
-      "workouts": [
-        {
-          "title": "Retest 1RM deadlift",
-          "description": "Log your best Deadlift 1 rep max lift.\n\nOnly log the heaviest 1 rep. Do not include sets prior to it."
-        },
-        {
-          "title": "\"Reinforced\"",
-          "description": "As many reps as possible in 11 mins of:\n1 Toes-to-bar\n9/6 Echo Bike Calories\n2 Toes-to-bars\n9/6 Echo Bike Calories\n3 Toes-to-bars\n9/6 Echo Bike Calories\n4 Toes-to-bars\n9/6 Echo Bike Calories\n5 Toes-to-bars\n9/6 Echo Bike Calories\n6 Toes-to-bars\n9/6 Echo Bike Calories\n7 Toes-to-bars\n9/6 Echo Bike Calories\n8 Toes-to-bars\n9/6 Echo Bike Calories\n9 Toes-to-bars\n9/6 Echo Bike Calories\n10 Toes-to-bars\n9/6 Echo Bike Calories\n11 Toes-to-bars\n9/6 Echo Bike Calories\n12 Toes-to-bars\n9/6 Echo Bike Calories\n13 Toes-to-bars\n9/6 Echo Bike Calories\n14 Toes-to-bars\n9/6 Echo Bike Calories\n15 Toes-to-bars\n9/6 Echo Bike Calories"
-        },
-        {
-          "title": "Performance",
-          "description": "As many reps as possible in 11 mins of:\n1 Toes-to-bar\n12/9 Echo Bike Calories\n2 Toes-to-bars\n12/9 Echo Bike Calories\n3 Toes-to-bars\n12/9 Echo Bike Calories\n4 Toes-to-bars\n12/9 Echo Bike Calories\n5 Toes-to-bars\n12/9 Echo Bike Calories\n6 Toes-to-bars\n12/9 Echo Bike Calories\n7 Toes-to-bars\n12/9 Echo Bike Calories\n8 Toes-to-bars\n12/9 Echo Bike Calories\n9 Toes-to-bars\n12/9 Echo Bike Calories\n10 Toes-to-bars\n12/9 Echo Bike Calories\n11 Toes-to-bars\n12/9 Echo Bike Calories\n12 Toes-to-bars\n12/9 Echo Bike Calories\n13 Toes-to-bars\n12/9 Echo Bike Calories\n14 Toes-to-bars\n12/9 Echo Bike Calories\n15 Toes-to-bars\n12/9 Echo Bike Calories"
-        }
-      ]
-    },
     {
       "date": "2026-12-22",
       "workouts": [
         {
           "title": "Retest 1RM test Jerk",
           "description": "Record your best Jerk 1 rep max lift.\n\nOnly include the heaviest 1 rep, do not include sets prior to it."
+        },
+        {
+          "title": "\"Crankshaft\"",
+          "description": "Complete as many rounds as possible in 16 mins of:\n10/8 Row Calories\n2 Rope Climbs\n10/8 Row Calories\n10 Dumbbell Push Press, 15/10 kg"
+        },
+        {
+          "title": "Performance",
+          "description": "Complete as many rounds as possible in 16 mins of:\n10/8 Row Calories\n2 Rope Climbs\n10/8 Row Calories\n10 Dumbbell Push Press, 22.5/15 kg"
         }
       ]
     },
@@ -33,6 +24,14 @@
         {
           "title": "Retest 1RM test Back squat",
           "description": "Log your best Back Squat 1 rep max lift.\n\nOnly log the heaviest 1 rep, do not include sets prior to it."
+        },
+        {
+          "title": "\"Afterburn\"",
+          "description": "For time:\n18 Thrusters, 35/25 kg\n18 Box Jumps, 24/20 in\nRun, 200 m\n14 Thrusters, 35/25 kg\n14 Box Jumps, 24/20 in\nRun, 200 m\n10 Thrusters, 35/25 kg\n10 Box Jumps, 24/20 in\nRun, 200 m\n6 Thrusters, 35/25 kg\n6 Box Jumps, 24/20 in\nRun, 200 m"
+        },
+        {
+          "title": "Performance",
+          "description": "For time:\n22 Thrusters, 35/25 kg\n22 Box Jumps, 24/20 in\nRun, 200 m\n18 Thrusters, 35/25 kg\n18 Box Jumps, 24/20 in\nRun, 200 m\n14 Thrusters, 35/25 kg\n14 Box Jumps, 24/20 in\nRun, 200 m\n10 Thrusters, 35/25 kg\n10 Box Jumps, 24/20 in\nRun, 200 m\n6 Thrusters, 35/25 kg\n6 Box Jumps, 24/20 in\nRun, 200 m"
         }
       ]
     },
@@ -50,19 +49,43 @@
     },
     {
       "date": "2026-12-27",
-      "workouts": []
+      "workouts": [
+        {
+          "title": "\"Whitewater\"",
+          "description": "For time:\n40/30 Bike Erg Calories\n-- then --\n4 rounds of:\n6 Hang Power Snatches, 35/25 kg\n6 Strict Pull-ups\n-- then --\n40/30 Bike Erg Calories\n-- then --\n4 rounds of:\n6 Hang Power Cleans, 50/35 kg\n6 Strict Pull-ups\n-- then --\n40/30 Bike Erg Calories\n-- then --\n4 rounds of:\n6 Deadlifts, 60/45 kg\n6 Strict Pull-ups"
+        },
+        {
+          "title": "Performance",
+          "description": "For time:\n40/30 Bike Erg Calories\n-- then --\n4 rounds of:\n6 Hang Power Snatches, 50/35 kg\n6 L Pull-ups\n-- then --\n40/30 Bike Erg Calories\n-- then --\n4 rounds of:\n6 Hang Power Cleans, 70/50 kg\n6 L Pull-ups\n-- then --\n40/30 Bike Erg Calories\n-- then --\n4 rounds of:\n6 Deadlifts, 90/65 kg\n6 L Pull-ups"
+        }
+      ]
     },
     {
       "date": "2026-12-28",
-      "workouts": []
+      "workouts": [
+        {
+          "title": "Annie",
+          "description": "For time:\n50 Double Unders\n50 AbMat Sit-ups\n40 Double Unders\n40 AbMat Sit-ups\n30 Double Unders\n30 AbMat Sit-ups\n20 Double Unders\n20 AbMat Sit-ups\n10 Double Unders\n10 AbMat Sit-ups"
+        }
+      ]
     },
     {
       "date": "2026-12-29",
-      "workouts": []
+      "workouts": [
+        {
+          "title": "Helen",
+          "description": "For time:\nRun, 400 m\n21 Kettlebell Swings, 24/16 kg\n12 Pull-ups\nRun, 400 m\n21 Kettlebell Swings, 24/16 kg\n12 Pull-ups\nRun, 400 m\n21 Kettlebell Swings, 24/16 kg\n12 Pull-ups"
+        }
+      ]
     },
     {
       "date": "2026-12-30",
-      "workouts": []
+      "workouts": [
+        {
+          "title": "Elizabeth",
+          "description": "For time:\n21 Power Cleans, 135 lbs\n21 Ring Dips\n15 Power Cleans, 135 lbs\n15 Ring Dips\n9 Power Cleans, 135 lbs\n9 Ring Dips"
+        }
+      ]
     },
     {
       "date": "2026-12-31",
@@ -78,6 +101,10 @@
     },
     {
       "date": "2027-01-03",
+      "workouts": []
+    },
+    {
+      "date": "2027-01-04",
       "workouts": []
     }
   ]
