@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-12-22T12:41:21.303459+01:00",
+  "updated_at": "2026-12-23T12:32:09.415745+01:00",
   "days": [
-    {
-      "date": "2026-12-22",
-      "workouts": [
-        {
-          "title": "Retest 1RM test Jerk",
-          "description": "Record your best Jerk 1 rep max lift.\n\nOnly include the heaviest 1 rep, do not include sets prior to it."
-        },
-        {
-          "title": "\"Crankshaft\"",
-          "description": "Complete as many rounds as possible in 16 mins of:\n10/8 Row Calories\n2 Rope Climbs\n10/8 Row Calories\n10 Dumbbell Push Press, 15/10 kg"
-        },
-        {
-          "title": "Performance",
-          "description": "Complete as many rounds as possible in 16 mins of:\n10/8 Row Calories\n2 Rope Climbs\n10/8 Row Calories\n10 Dumbbell Push Press, 22.5/15 kg"
-        }
-      ]
-    },
     {
       "date": "2026-12-23",
       "workouts": [
@@ -27,11 +10,11 @@
         },
         {
           "title": "\"Afterburn\"",
-          "description": "For time:\n18 Thrusters, 35/25 kg\n18 Box Jumps, 24/20 in\nRun, 200 m\n14 Thrusters, 35/25 kg\n14 Box Jumps, 24/20 in\nRun, 200 m\n10 Thrusters, 35/25 kg\n10 Box Jumps, 24/20 in\nRun, 200 m\n6 Thrusters, 35/25 kg\n6 Box Jumps, 24/20 in\nRun, 200 m"
+          "description": "For time:\n18 Thrusters, 35/25 kg\n18 Russian Kettlebell Swings\nRun, 200 m\n14 Thrusters, 35/25 kg\n14 Russian Kettlebell Swings\nRun, 200 m\n10 Thrusters, 35/25 kg\n10 Russian Kettlebell Swings\nRun, 200 m\n6 Thrusters, 35/25 kg\n6 Russian Kettlebell Swings\nRun, 200 m"
         },
         {
           "title": "Performance",
-          "description": "For time:\n22 Thrusters, 35/25 kg\n22 Box Jumps, 24/20 in\nRun, 200 m\n18 Thrusters, 35/25 kg\n18 Box Jumps, 24/20 in\nRun, 200 m\n14 Thrusters, 35/25 kg\n14 Box Jumps, 24/20 in\nRun, 200 m\n10 Thrusters, 35/25 kg\n10 Box Jumps, 24/20 in\nRun, 200 m\n6 Thrusters, 35/25 kg\n6 Box Jumps, 24/20 in\nRun, 200 m"
+          "description": "For time:\n22 Thrusters, 35/25 kg\n22 Russian Kettlebell Swings\nRun, 200 m\n18 Thrusters, 35/25 kg\n18 Russian Kettlebell Swings\nRun, 200 m\n14 Thrusters, 35/25 kg\n14 Russian Kettlebell Swings\nRun, 200 m\n10 Thrusters, 35/25 kg\n10 Russian Kettlebell Swings\nRun, 200 m\n6 Thrusters, 35/25 kg\n6 Russian Kettlebell Swings\nRun, 200 m"
         }
       ]
     },
@@ -105,6 +88,10 @@
     },
     {
       "date": "2027-01-04",
+      "workouts": []
+    },
+    {
+      "date": "2027-01-05",
       "workouts": []
     }
   ]
