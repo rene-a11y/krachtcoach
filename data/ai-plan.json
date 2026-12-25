@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-23T12:32:35.448228+01:00",
+  "generated_at": "2026-12-25T12:35:33.944895+01:00",
   "model": "claude-sonnet-4-6",
   "weeks": [
     {
       "week_start": "2026-12-28",
       "week_end": "2027-01-03",
       "A": {
-        "summary": "Volledige bovenlichaam hypertrofiesessie op zondag, met voldoende volume en intensiteit voor groei. Maandag volledig rust zodat je fris aan Helen begint op dinsdag. Houd 2-3 herhalingen in reserve op alle oefeningen.",
+        "summary": "Volledige bovenlichaam hypertrofiesessie op zondag met voldoende volume en intensiteit. Maandag is volledige rust, dus je mag hier iets meer gas geven dan normaal — blijf wel 2-3 herhalingen van falen en vermijd overmatige spierpijn richting dinsdag.",
         "exercises": [
           {
             "name": "Barbell bench press",
             "sets": 3,
             "reps": "8",
-            "note": "Zwaarder dan vorige week als je hersteld bent; stop met 2 reps in reserve, nooit tot falen.",
+            "note": "Stevige maar beheersbare belasting, 2 herhalingen in reserve. Verhoog gewicht als de vorige sessie vlot aanvoelde.",
             "icon": "🏋️",
             "focus": "Borst"
           },
@@ -20,7 +20,7 @@
             "name": "Lat pulldown",
             "sets": 3,
             "reps": "8",
-            "note": "Stuur de stang naar je borstbeen, houd je romp stabiel; 2-3 reps in reserve.",
+            "note": "Volledige bewegingsuitslag, trek naar de borst. 2-3 herhalingen in reserve.",
             "icon": "↙️",
             "focus": "Brede rug"
           },
@@ -28,7 +28,7 @@
             "name": "Incline dumbbell press",
             "sets": 3,
             "reps": "8",
-            "note": "Lichte hoek (30-45°), focus op borstspanning bovenaan; gecontroleerde negatief.",
+            "note": "Focus op de bovenste borst, gecontroleerde excentrische fase. Niet tot falen.",
             "icon": "💪",
             "focus": "Bovenborst"
           },
@@ -36,44 +36,44 @@
             "name": "Chest-supported machine row",
             "sets": 3,
             "reps": "8",
-            "note": "Trek de ellebogen naar achteren, knijp de schouderbladen samen; stabiele borst op het kussen.",
+            "note": "Schouderbladen samenknijpen aan het einde van de beweging. Stabiele positie, 2 herhalingen in reserve.",
             "icon": "🚣",
             "focus": "Rugdikte"
           },
           {
-            "name": "Dumbbell lateral raise",
-            "sets": 3,
-            "reps": "12-15",
-            "note": "Licht gewicht, langzaam omlaag; stop bij schouderhoogte, geen momentum.",
-            "icon": "🙆",
-            "focus": "Zijkant schouders"
-          },
-          {
             "name": "Pec Deck Machine",
-            "sets": 2,
-            "reps": "12-15",
-            "note": "Volledige stretch aan het begin, knijp de borst samen aan het einde van de beweging.",
+            "sets": 3,
+            "reps": "10-15",
+            "note": "Langzaam en gecontroleerd, voel de rek in de borst. Licht tot matig gewicht.",
             "icon": "💪",
             "focus": "Borst"
           },
           {
+            "name": "Dumbbell lateral raise",
+            "sets": 3,
+            "reps": "10-15",
+            "note": "Lichte dumbbells, ellebogen licht gebogen. Stop bij schouderhoogte.",
+            "icon": "🙆",
+            "focus": "Zijkant schouders"
+          },
+          {
             "name": "Hammer curl",
             "sets": 2,
-            "reps": "10-12",
-            "note": "Neutrale greep, beide armen tegelijk of afwisselend; geen slingeren met de romp.",
+            "reps": "10-15",
+            "note": "Neutrale grip, beide armen tegelijk of afwisselend. Gecontroleerde beweging.",
             "icon": "💪",
             "focus": "Biceps"
           }
         ]
       },
       "B": {
-        "summary": "Helen (3 ronden hardlopen, kettlebell swings en pull-ups) belast de rug, schouders en biceps flink. Omdat de vrijdag-WOD niet beschikbaar is, houden we woensdag conservatief: voldoende volume voor hypertrofie, maar geen oefeningen die de vermoeidheid van dinsdag verergeren of vrijdag in gevaar brengen. Pull-ups en zwaar trekwerk worden vermeden; de focus ligt op borst, schouders, triceps en lichte geïsoleerde bicepsarbeid.",
+        "summary": "Helen (dinsdag) bevat drie rondes hardlopen, kettlebell swings en pull-ups — de rug en schouders zijn daardoor vermoeid. Vrijdag-WOD is niet beschikbaar, dus de sessie blijft conservatief om vrijdag geen risico te lopen. Focus op borst, armen en geïsoleerde schouderoefeningen; vermijd zware trekbewegingen en hoge rugbelasting.",
         "exercises": [
           {
             "name": "Barbell bench press",
-            "sets": 3,
+            "sets": 4,
             "reps": "8",
-            "note": "Primaire duwbeweging vandaag; iets lichter dan zondag als je nog vermoeid bent van Helen, 2-3 reps in reserve.",
+            "note": "Primaire drukbeweging van de dag. Matig gewicht, 2-3 herhalingen in reserve vanwege vermoeidheid van dinsdag.",
             "icon": "🏋️",
             "focus": "Borst"
           },
@@ -81,55 +81,55 @@
             "name": "Incline dumbbell press",
             "sets": 3,
             "reps": "8",
-            "note": "Bovenste borst aanvullen na bankdrukken; gecontroleerde tempo, geen lockout bovenaan.",
+            "note": "Bovenste borst aanvullen na de bankdruk. Gecontroleerde beweging, niet tot falen.",
             "icon": "💪",
             "focus": "Bovenborst"
+          },
+          {
+            "name": "Pec Deck Machine",
+            "sets": 3,
+            "reps": "10-15",
+            "note": "Isolatie voor de borst, lage belasting op de rug. Voel de samentrekking in het midden van de borst.",
+            "icon": "💪",
+            "focus": "Borst"
           },
           {
             "name": "Chest-supported machine row",
             "sets": 3,
             "reps": "8",
-            "note": "Machine ondersteunt de romp zodat de vermoeidheid van de swings niet meespeelt; matig gewicht, 2-3 reps in reserve.",
+            "note": "Rugondersteuning vermindert axiale belasting. Lichtere belasting dan normaal vanwege pull-ups en swings op dinsdag.",
             "icon": "🚣",
             "focus": "Rugdikte"
           },
           {
-            "name": "Pec Deck Machine",
-            "sets": 3,
-            "reps": "12-15",
-            "note": "Isoleer de borst zonder extra belasting op de rug of schouders; langzame negatief voor meer spanning.",
-            "icon": "💪",
-            "focus": "Borst"
-          },
-          {
             "name": "Reverse Pec Deck",
             "sets": 3,
-            "reps": "12-15",
-            "note": "Achterste deltaspier en rhomboïden; licht gewicht, armen licht gebogen, geen momentum.",
+            "reps": "10-15",
+            "note": "Achterste deltaspier en bovenrug. Licht gewicht, gecontroleerd — rug was al actief op dinsdag.",
             "icon": "🪽",
             "focus": "Achterste schouder"
           },
           {
             "name": "Dumbbell lateral raise",
             "sets": 3,
-            "reps": "12-15",
-            "note": "Zijdelinge deltakop; houd het gewicht laag genoeg om de vermoeidheid van de swings niet te voelen in de schouders.",
+            "reps": "10-15",
+            "note": "Zijdelinge deltaspier, minimale rugbelasting. Licht gewicht, stop bij schouderhoogte.",
             "icon": "🙆",
             "focus": "Zijkant schouders"
           },
           {
             "name": "Cable triceps pushdown",
             "sets": 3,
-            "reps": "12-15",
-            "note": "Ellebogen gefixeerd naast de romp; volledige extensie onderaan, gecontroleerd terug omhoog.",
+            "reps": "10-15",
+            "note": "Triceps isolatie, geen belasting op vermoeid rugweefsel. Strak houden, ellebogen gefixeerd.",
             "icon": "💪",
             "focus": "Triceps"
           },
           {
             "name": "Biceps curl",
-            "sets": 2,
-            "reps": "12-15",
-            "note": "Licht volume na de pull-up belasting van dinsdag; houd het gewicht bescheiden, focus op de spiercontractie.",
+            "sets": 3,
+            "reps": "10-15",
+            "note": "Supinerende greep, gecontroleerde excentrische fase. Lichtere belasting dan zondag — biceps waren actief bij pull-ups.",
             "icon": "💪",
             "focus": "Biceps"
           }

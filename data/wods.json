@@ -1,27 +1,6 @@
 {
-  "updated_at": "2026-12-23T12:32:09.415745+01:00",
+  "updated_at": "2026-12-25T12:35:10.343727+01:00",
   "days": [
-    {
-      "date": "2026-12-23",
-      "workouts": [
-        {
-          "title": "Retest 1RM test Back squat",
-          "description": "Log your best Back Squat 1 rep max lift.\n\nOnly log the heaviest 1 rep, do not include sets prior to it."
-        },
-        {
-          "title": "\"Afterburn\"",
-          "description": "For time:\n18 Thrusters, 35/25 kg\n18 Russian Kettlebell Swings\nRun, 200 m\n14 Thrusters, 35/25 kg\n14 Russian Kettlebell Swings\nRun, 200 m\n10 Thrusters, 35/25 kg\n10 Russian Kettlebell Swings\nRun, 200 m\n6 Thrusters, 35/25 kg\n6 Russian Kettlebell Swings\nRun, 200 m"
-        },
-        {
-          "title": "Performance",
-          "description": "For time:\n22 Thrusters, 35/25 kg\n22 Russian Kettlebell Swings\nRun, 200 m\n18 Thrusters, 35/25 kg\n18 Russian Kettlebell Swings\nRun, 200 m\n14 Thrusters, 35/25 kg\n14 Russian Kettlebell Swings\nRun, 200 m\n10 Thrusters, 35/25 kg\n10 Russian Kettlebell Swings\nRun, 200 m\n6 Thrusters, 35/25 kg\n6 Russian Kettlebell Swings\nRun, 200 m"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-24",
-      "workouts": []
-    },
     {
       "date": "2026-12-25",
       "workouts": []
@@ -92,6 +71,14 @@
     },
     {
       "date": "2027-01-05",
+      "workouts": []
+    },
+    {
+      "date": "2027-01-06",
+      "workouts": []
+    },
+    {
+      "date": "2027-01-07",
       "workouts": []
     }
   ]
