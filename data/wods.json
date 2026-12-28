@@ -1,19 +1,6 @@
 {
-  "updated_at": "2026-12-27T12:12:16.731232+01:00",
+  "updated_at": "2026-12-28T14:14:25.406009+01:00",
   "days": [
-    {
-      "date": "2026-12-27",
-      "workouts": [
-        {
-          "title": "\"Whitewater\"",
-          "description": "For time:\n40/30 Bike Erg Calories\n-- then --\n4 rounds of:\n6 Hang Power Snatches, 35/25 kg\n6 Strict Pull-ups\n-- then --\n40/30 Bike Erg Calories\n-- then --\n4 rounds of:\n6 Hang Power Cleans, 50/35 kg\n6 Strict Pull-ups\n-- then --\n40/30 Bike Erg Calories\n-- then --\n4 rounds of:\n6 Deadlifts, 60/45 kg\n6 Strict Pull-ups"
-        },
-        {
-          "title": "Performance",
-          "description": "For time:\n40/30 Bike Erg Calories\n-- then --\n4 rounds of:\n6 Hang Power Snatches, 50/35 kg\n6 L Pull-ups\n-- then --\n40/30 Bike Erg Calories\n-- then --\n4 rounds of:\n6 Hang Power Cleans, 70/50 kg\n6 L Pull-ups\n-- then --\n40/30 Bike Erg Calories\n-- then --\n4 rounds of:\n6 Deadlifts, 90/65 kg\n6 L Pull-ups"
-        }
-      ]
-    },
     {
       "date": "2026-12-28",
       "workouts": [
@@ -79,6 +66,10 @@
     },
     {
       "date": "2027-01-09",
+      "workouts": []
+    },
+    {
+      "date": "2027-01-10",
       "workouts": []
     }
   ]
